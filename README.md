@@ -1,2 +1,2 @@
-# PhysicalBoxContainer
-A simple component for easily configuring a box environment with collision boundaries.
+# PackageAuthoring
+Tools and Templates to ease the creation of installable content for Unity3D projects through Package Manager.

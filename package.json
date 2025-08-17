@@ -1,0 +1,18 @@
+{
+  "name": "itgoesboink.dev.components.physicalboxcontainer",
+  "version": "0.0.1",
+  "displayName": "Physical Box Container",
+  "description": "A highly-configurable box-apparatus which features togglable walls, orientations, boundary settings, demensions, and more.",
+  "unity": "2022.3",
+  "unityRelease": "25f1",
+  "documentationUrl": "https://github.com/ItGoesBOINK/PhysicalBoxContainer#",
+  "changelogUrl": "https://github.com/ItGoesBOINK/PhysicalBoxContainer/activity",
+  "licensesUrl": "https://github.com/ItGoesBOINK/PhysicalBoxContainer?tab=Apache-2.0-1-ov-file#readme",
+  "dependencies": {},
+ "keywords": [],
+  "author": {
+    "name": "It Goes BOINK!",
+    "email": "itgoesboink@gmail.com",
+    "url": "https://www.itgoesboink.com"
+  }
+}
